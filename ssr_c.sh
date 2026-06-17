@@ -2,7 +2,7 @@
 set -e
 
 # 提示用户输入服务器地址
-read -p "请输入服务地址（例如：https://status.67890.de/report）: " server_address
+read -p "请输入服务地址（例如：https://status.passall.us/report）: " server_address
 
 # 提示用户输入用户名和密码
 read -p "请输入用户名（例如：h2）: " user_name
